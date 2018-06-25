@@ -1,6 +1,6 @@
 Companies across the world spend millions of dollars on trade shows because there are plenty of opportunities for them to meet business goals and objectives. For example, the right trade show could help them network with fellow professionals, provide a perfect opportunity for branding, and achieve sales targets. But exhibiting at these shows isn’t cheap. If you want to recoup your investment, here are five things to follow: 
 
-**Focus on First Impressions: **
+**Focus on First Impressions:**
 
 A positive first impression is very important, especially in a business environment – it sets the tone for what you represent. From picking the best [trade show banner stands](https://www.bannerstandpros.com/) to sending the best business representatives, there are several subtle ways to influence potential clients. Companies that regularly stand out at trade shows do not settle for a boring and bland booth. They opt for customized tents, tablecloths, banners etc. with colorful graphics and catchy content. 
 
